@@ -28,9 +28,9 @@
 
 30일 체험 기간이 끝난 뒤 계속 사용하려면 시리얼 번호가 필요합니다.
 
-1. 프로그램의 **[메뉴 위치, 예: 도움말 → 라이선스]**에서 **PC 키 값**을 확인합니다.
-2. PC 키 값을 **[문의처 메일]**로 보내 주세요.
-3. 발급받은 **시리얼 번호**를 같은 화면에 입력하면 등록이 완료됩니다.
+1. 프로그램의 메뉴 → 도움말 → 라이선스에서 PC 키 값을 확인합니다.
+2. PC 키 값을 문의처 메일로 보내 주세요.
+3. 발급받은 시리얼 번호를 같은 화면에 입력하면 등록이 완료됩니다.
 
 > 시리얼 번호는 PC 키 값을 보낸 해당 PC에서만 사용할 수 있습니다.
 
@@ -43,14 +43,9 @@
 
     Get-FileHash .\mAutoDesign_Setup.exe -Algorithm SHA256
 
-## 라이선스
-
-mAutoDesign을 사용하려면 라이선스 키가 필요합니다.
-라이선스 구매 및 발급 문의: office@cnergycube.com, ted.park@cnergycube.com, luna.hong@cnergycube.com
-
 ## 문의
 
-- 기술 지원: office@cnergycube.com, ted.park@cnergycube.com, luna.hong@cnergycube.com
+- 기술 지원: office@cnergycube.com
 - 웹사이트: http://www.cnergycube.com/
 
 ---
