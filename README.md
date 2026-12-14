@@ -43,6 +43,20 @@
 
     Get-FileHash .\mAutoDesign_Setup.exe -Algorithm SHA256
 
+### 다운로드 또는 설치 시 경고가 나타나는 경우
+
+새 버전은 다운로드 이력이 적어 브라우저나 Windows에서 아래와 같은 경고가 나타날 수 있습니다.
+
+- "일반적으로 다운로드되지 않습니다" (Edge / Chrome)
+- "Windows의 PC 보호" (실행 시)
+
+경고 창에 표시된 **게시자가 `Cnergycube Co.,Ltd.`인지 확인**하신 뒤 진행해 주세요.
+
+- Edge: 다운로드 목록에서 **⋯ → 유지 → 그래도 계속**
+- Windows 실행 시: **추가 정보 → 실행**
+
+게시자가 다르거나 "알 수 없는 게시자"로 표시되면 설치하지 말고 office@cnergycube.com으로 알려 주세요.
+
 ## 문의
 
 - 기술 지원: office@cnergycube.com
